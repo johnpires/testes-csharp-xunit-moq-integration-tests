@@ -1,0 +1,57 @@
+## .NET / C# .gitignore
+
+# Build outputs
+bin/
+obj/
+out/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Test results
+TestResults/
+test-results/
+*.trx
+*.coverage
+*.coveragexml
+
+# Coverage
+coverage/
+coverage-report/
+StrykerOutput/
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+!.env.example
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Docker
+docker-compose.override.yml
+
+# Temporary files
+*.tmp
+*.temp
